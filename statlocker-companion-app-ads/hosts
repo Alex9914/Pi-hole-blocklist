@@ -18,142 +18,142 @@
 # (224 observed hosts, all covered).
 
 # --- Playwire / RAMP (the app's ad engine; served via Intergient) ---
-intergient.com
-cdn.intergient.com
-pbc.intergient.com
-pbs.intergient.com
-cd836371f1d.cdn.intergient.com
-cdn.intergi.com
-intergi.com
-playwire.com
+0.0.0.0 intergient.com
+0.0.0.0 cdn.intergient.com
+0.0.0.0 pbc.intergient.com
+0.0.0.0 pbs.intergient.com
+0.0.0.0 cd836371f1d.cdn.intergient.com
+0.0.0.0 cdn.intergi.com
+0.0.0.0 intergi.com
+0.0.0.0 playwire.com
 
 # --- Google ad infrastructure ---
-doubleclick.net
-googleadservices.com
-googlesyndication.com
-googletagservices.com
-adtrafficquality.google
-fundingchoicesmessages.google.com
-imasdk.googleapis.com
-2mdn.net
-adsafeprotected.com
-test-adsafeprotected.com
+0.0.0.0 doubleclick.net
+0.0.0.0 googleadservices.com
+0.0.0.0 googlesyndication.com
+0.0.0.0 googletagservices.com
+0.0.0.0 adtrafficquality.google
+0.0.0.0 fundingchoicesmessages.google.com
+0.0.0.0 imasdk.googleapis.com
+0.0.0.0 2mdn.net
+0.0.0.0 adsafeprotected.com
+0.0.0.0 test-adsafeprotected.com
 
 # --- Amazon ad infrastructure (specific subdomains only - amazon.com/a2z.com
 #     apexes stay reachable) ---
-amazon-adsystem.com
-tahoe-analytics.publishers.advertising.a2z.com
-cxm-bcn.publisher-services.amazon.dev
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 tahoe-analytics.publishers.advertising.a2z.com
+0.0.0.0 cxm-bcn.publisher-services.amazon.dev
 
 # --- Ad exchanges / bidders ---
-casalemedia.com
-adnxs.com
-adnxs-simple.com
-criteo.net
-criteo.com
-pubmatic.com
-openxcdn.net
-openx.net
-crwdcntrl.net
-fastclick.net
-flashtalking.com
-id5-sync.com
-eu-1-id5-sync.com
-bidswitch.net
-magnite-audience-prod.com
-smartadserver.com
-indexww.com
-rtbhouse.com
-ad-delivery.net
-kueezrtb.com
-minutemedia-prebid.com
-the-ozone-project.com
+0.0.0.0 casalemedia.com
+0.0.0.0 adnxs.com
+0.0.0.0 adnxs-simple.com
+0.0.0.0 criteo.net
+0.0.0.0 criteo.com
+0.0.0.0 pubmatic.com
+0.0.0.0 openxcdn.net
+0.0.0.0 openx.net
+0.0.0.0 crwdcntrl.net
+0.0.0.0 fastclick.net
+0.0.0.0 flashtalking.com
+0.0.0.0 id5-sync.com
+0.0.0.0 eu-1-id5-sync.com
+0.0.0.0 bidswitch.net
+0.0.0.0 magnite-audience-prod.com
+0.0.0.0 smartadserver.com
+0.0.0.0 indexww.com
+0.0.0.0 rtbhouse.com
+0.0.0.0 ad-delivery.net
+0.0.0.0 kueezrtb.com
+0.0.0.0 minutemedia-prebid.com
+0.0.0.0 the-ozone-project.com
 
 # --- Identity sync / data brokers ---
-intentiq.com
-confiant-integrations.net
-ups.analytics.yahoo.com
-connectid.analytics.yahoo.com
-analytics.yahoo.com
-tapad.com
-quantserve.com
-quantcount.com
-attekmi.co
-btloader.com
-btmessage.com
-hadronid.net
-liadm.com
-presage.io
-shb-sync.com
-thrtle.com
-simpli.fi
-fiftyt.com
-uidapi.co
-optable.co
-sharethrough.com
-nextmillmedia.com
-brand-display.com
-agkn.com
-durationmedia.net
-yellowblue.io
-media.net
-ad-score.com
-scorecardresearch.com
-imrworldwide.com
-adsrvr.org
-everesttech.net
-cootlogix.com
+0.0.0.0 intentiq.com
+0.0.0.0 confiant-integrations.net
+0.0.0.0 ups.analytics.yahoo.com
+0.0.0.0 connectid.analytics.yahoo.com
+0.0.0.0 analytics.yahoo.com
+0.0.0.0 tapad.com
+0.0.0.0 quantserve.com
+0.0.0.0 quantcount.com
+0.0.0.0 attekmi.co
+0.0.0.0 btloader.com
+0.0.0.0 btmessage.com
+0.0.0.0 hadronid.net
+0.0.0.0 liadm.com
+0.0.0.0 presage.io
+0.0.0.0 shb-sync.com
+0.0.0.0 thrtle.com
+0.0.0.0 simpli.fi
+0.0.0.0 fiftyt.com
+0.0.0.0 uidapi.co
+0.0.0.0 optable.co
+0.0.0.0 sharethrough.com
+0.0.0.0 nextmillmedia.com
+0.0.0.0 brand-display.com
+0.0.0.0 agkn.com
+0.0.0.0 durationmedia.net
+0.0.0.0 yellowblue.io
+0.0.0.0 media.net
+0.0.0.0 ad-score.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 imrworldwide.com
+0.0.0.0 adsrvr.org
+0.0.0.0 everesttech.net
+0.0.0.0 cootlogix.com
 
 # --- Sharing / widgets / misc ad delivery ---
-sharethis.com
-stackadapt.com
-rlcdn.com
-kargo.com
-adlightning.com
-ccgateway.net
-eyeota.net
-bbvms.com
+0.0.0.0 sharethis.com
+0.0.0.0 stackadapt.com
+0.0.0.0 rlcdn.com
+0.0.0.0 kargo.com
+0.0.0.0 adlightning.com
+0.0.0.0 ccgateway.net
+0.0.0.0 eyeota.net
+0.0.0.0 bbvms.com
 
 # --- Ad creatives / CDN edges ---
-ml314.com
-dns-finder.com
-d2qlq4kdetaeuz.cloudfront.net
-creativecdn.com
-secure-signals-gazetkowo-300234255994.europe-west4.run.app
+0.0.0.0 ml314.com
+0.0.0.0 dns-finder.com
+0.0.0.0 d2qlq4kdetaeuz.cloudfront.net
+0.0.0.0 creativecdn.com
+0.0.0.0 secure-signals-gazetkowo-300234255994.europe-west4.run.app
 
 # --- FT static assets (used by Statlocker ad units) ---
-agen-assets.ftstatic.com
-ajs-assets.ftstatic.com
+0.0.0.0 agen-assets.ftstatic.com
+0.0.0.0 ajs-assets.ftstatic.com
 
 # --- JW Player ad tech only (the JW Player video platform itself stays
 #     reachable so highlight playback works; only its ad-tech subdomain goes) ---
-prd.jwpltx.com
+0.0.0.0 prd.jwpltx.com
 
 # --- added by domain watcher on 2026-11-05 ---
-apps.sascdn.com
-assets.msn.com
-blobs.omnitagjs.com
-capi.connatix.com
-cdn.edkt.io
-cdn3.richaudience.com
-cds.connatix.com
-ced-ns.sascdn.com
-csync.smilewanted.com
-eb2.3lift.com
-exchange.postrelease.com
-g2.gumgum.com
-id.hadron.ad.gt
-lexicon.33across.com
-pre.ads.justpremium.com
-prebid-server.rubiconproject.com
-prebid.ad.smaato.net
-prebid.smilewanted.com
-prebid.trustedstack.com
-prod.euid.eu
-prod.uidapi.com
-shb.richaudience.com
-sync.richaudience.com
-t4.richmediastudio.com
-tlx.3lift.com
-video-outstream.rubiconproject.com
-visitor.omnitagjs.com
+0.0.0.0 apps.sascdn.com
+0.0.0.0 assets.msn.com
+0.0.0.0 blobs.omnitagjs.com
+0.0.0.0 capi.connatix.com
+0.0.0.0 cdn.edkt.io
+0.0.0.0 cdn3.richaudience.com
+0.0.0.0 cds.connatix.com
+0.0.0.0 ced-ns.sascdn.com
+0.0.0.0 csync.smilewanted.com
+0.0.0.0 eb2.3lift.com
+0.0.0.0 exchange.postrelease.com
+0.0.0.0 g2.gumgum.com
+0.0.0.0 id.hadron.ad.gt
+0.0.0.0 lexicon.33across.com
+0.0.0.0 pre.ads.justpremium.com
+0.0.0.0 prebid-server.rubiconproject.com
+0.0.0.0 prebid.ad.smaato.net
+0.0.0.0 prebid.smilewanted.com
+0.0.0.0 prebid.trustedstack.com
+0.0.0.0 prod.euid.eu
+0.0.0.0 prod.uidapi.com
+0.0.0.0 shb.richaudience.com
+0.0.0.0 sync.richaudience.com
+0.0.0.0 t4.richmediastudio.com
+0.0.0.0 tlx.3lift.com
+0.0.0.0 video-outstream.rubiconproject.com
+0.0.0.0 visitor.omnitagjs.com
